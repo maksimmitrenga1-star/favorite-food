@@ -2,3 +2,101 @@
             background-color: black;
             color: white;
         }
+    header{
+display:flex ;
+  justify-content:space-between; 
+margin: 20px 20px 0px 20px;
+    }*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+.hero-section{
+display: flex;
+justify-content: center;
+align-items: flex-start;
+
+}
+.hero-content{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+.a{
+    color: rgb(255, 255, 255);
+    background-color: rgb(17, 0, 195);
+}
+.nav-header{
+gap: 150px;
+display: flex;
+}
+
+.description{
+max-width: 1200px;
+margin: auto;
+text-align: center;
+font-size: x-large;
+}
+.text-color{
+color: rgb(62, 61, 61);
+
+}
+.Product{
+display: flex;
+gap: 20px;
+
+}
+ol{
+
+    color: rgb(90, 88, 88);
+}
+.sushi-play{
+
+display: flex;
+justify-content: right;
+align-items: flex-start;
+
+
+}
+.app-section{
+display: flex;
+gap: 50px;
+margin: 0px 20px ;
+align-items: center;
+
+}
+.app-text{
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+gap: 100px;
+} 
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.about {
+    position: relative;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+
+.about h2 {
+    font-size: 56px;
+    color: #e63946;
+    margin: 24px;
+    
+}
+
+.about p {
+    max-width: 600px;
+    margin: 0 auto;
+   line-height: 2;
+}
+
+

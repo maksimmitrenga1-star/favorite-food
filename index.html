@@ -4,20 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sushi Klas</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header>
-        <img src="./images/Круглий логотип суші з паличками.png" alt="логотип"width="60px">
-        <h1>Sushi Klas</h1>
-        <nav>
-            <a href="index.html">Main</a>
+        <div>
+            <img src="./images/Круглий логотип суші з паличками.png" alt="логотип" width="60px" class="logo">
+            <h1>Sushi Klas</h1>
+        </div>
+
+        <nav class="nav-header"> <a href="index.html">Main</a>
             <a href="index.html">About us</a>
             <a href="index.html">Treiners</a>
             <a href="index.html">App</a>
         </nav>
+
         <div class="icons">
             <a href="https://instagram.com">
                 <img src="./images/Inst.png">
@@ -33,189 +36,213 @@
             </a>
         </div>
     </header>
-    <main>
+    <main><div class="about container" id="about">
+    <h2>Sushi</h2>
+    <p>Суші — одна з найпопулярніших страв традиційної японської кухні, яка здобула світову прихильність
+                завдяки гармонійному поєднанню
+                свіжих інгредієнтів, користі для здоров'я та витонченій подачі.</p>
+   
+</div>
+        
         <div class="hero-section">
-            <section>
-                <h2>Sushi</h2>
-                <p>Суші — одна з найпопулярніших страв традиційної японської кухні, яка здобула світову прихильність
-                    завдяки гармонійному поєднанню
-                    свіжих інгредієнтів, користі для здоров'я та витонченій подачі.</p>
-            </section>
+
+            <div class="hero-content">
+                <section>
+
+
+                    <p>Історія виникнення суші бере початок у Південній Азії, де варений рис почали застосовувати для
+                        приготування й
+                        консервування риби. Очищена й розрізана на невеликі шматочки риба посипалася сіллю та
+                        змішувалася з
+                        рисом,
+                        після чого
+                        поміщувалась під тиск із каменів, який за декілька днів замінювався кришкою. Протягом декількох
+                        місяців
+                        відбувався
+                        процес молочнокислої ферментації рису та риби. Приблизно у VII столітті через Китай та Таїланд
+                        цей
+                        спосіб
+                        отримав
+                        розповсюдження в Японії (де ця страва існує дотепер під назвою наредзуші). Традиція споживання
+                        ферментованої
+                        риби
+                        збереглася й на сьогодні в країнах Південної Азії. Китайський ієрогліф, що перекладається як
+                        суші,
+                        означає
+                        «маринована риба», однак, традиція їх приготування в Китаї зникла. На сьогодні в Японії таким
+                        чином
+                        готують
+                        інарі-дзуші.</p>
+                </section>
+
+                <a href="https://uk.wikipedia.org/wiki/Суші" target="_blank" class="wiki">
+                    <button class="a">цікавинки про суші</button>
+                </a>
+            </div>
             <img src="https://static.moncloa.com/wp-content/uploads/2026/03/sushi-.webp" alt="sushi-header"
-                width="500px" />
-            <a href="https://uk.wikipedia.org/wiki/Суші" target="_blank">
-                <button>цікавинки про суші</button>
-            </a>
+                width="500px" class="img2">
+
+
         </div>
-        <div class="adout-section">
-            <p>Історія виникнення суші бере початок у Південній Азії, де варений рис почали застосовувати для
-                приготування й
-                консервування риби. Очищена й розрізана на невеликі шматочки риба посипалася сіллю та змішувалася з
-                рисом,
-                після чого
-                поміщувалась під тиск із каменів, який за декілька днів замінювався кришкою. Протягом декількох місяців
-                відбувався
-                процес молочнокислої ферментації рису та риби. Приблизно у VII столітті через Китай та Таїланд цей
-                спосіб
-                отримав
-                розповсюдження в Японії (де ця страва існує дотепер під назвою наредзуші). Традиція споживання
-                ферментованої
-                риби
-                збереглася й на сьогодні в країнах Південної Азії. Китайський ієрогліф, що перекладається як суші,
-                означає
-                «маринована риба», однак, традиція їх приготування в Китаї зникла. На сьогодні в Японії таким чином
-                готують
-                інарі-дзуші.</p>
+        <div class="description">
+            <p><span class="text-color">Суші — це одна з найвідоміших страв японської кухні</span>, яка стала глобальним
+                символом мінімалізму, гармонії та поваги до продукту.
+                Хоча сьогодні <span class="text-color">суші асоціюються передусім із сирою рибою,</span> їхня історія
+                починалася зовсім інакше.</p>
         </div>
-        <div class="Product">
+        <div class="Product-counteiner">
             <h2>our product</h2>
             <button>
-                < </button>
-                    <button> > </button>
-                    <div class="product">
-                        <img src="images/image 14.png" />
-                        <h2>brown bread</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
-                            perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
-                            veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
-                        <span>19.55</span>
-                        <button>Buy now</button>
-                    </div>
-                    <div class="product">
-                        <img src="images/image 14.png" />
-                        <h2>brown bread</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
-                            perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
-                            veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
-                        <span>19.55</span>
-                        <button>Buy now</button>
-                    </div>
-                    <div class="product">
-                        <img src="images/image 14.png" />
-                        <h2>brown bread</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
-                            perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
-                            veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
-                        <span>19.55</span>
-                        <button>Buy now</button>
-                    </div>
-                    <div class="product">
-                        <img src="images/image 14.png" />
-                        <h2>brown bread</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
-                            perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
-                            veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
-                        <span>19.55</span>
-                        <button>Buy now</button>
-                    </div>
-                    <div class="product">
-                        <img src="images/image 14.png" />
-                        <h2>brown bread</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
-                            perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
-                            veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
-                        <span>19.55</span>
-                        <button>Buy now</button>
-                    </div>
-                    <div class="product">
-                        <img src="images/image 14.png" />
-                        <h2>brown bread</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
-                            perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
-                            veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
-                        <span>19.55</span>
-                        <button>Buy now</button>
-                    </div>
+                &lt; </button>
+            <button> &gt; </button>
+            <div class="Product">
+
+                <div class="product">
+                    <img src="images/image 14.png" />
+                    <h2>brown bread</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
+                        perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
+                        veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
+                    <span>19.55</span>
+                    <button>Buy now</button>
+                </div>
+                <div class="product">
+                    <img src="images/image 14.png" />
+                    <h2>brown bread</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
+                        perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
+                        veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
+                    <span>19.55</span>
+                    <button>Buy now</button>
+                </div>
+                <div class="product">
+                    <img src="images/image 14.png" />
+                    <h2>brown bread</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
+                        perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
+                        veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
+                    <span>19.55</span>
+                    <button>Buy now</button>
+                </div>
+                <div class="product">
+                    <img src="images/image 14.png" />
+                    <h2>brown bread</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
+                        perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
+                        veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
+                    <span>19.55</span>
+                    <button>Buy now</button>
+                </div>
+                <div class="product">
+                    <img src="images/image 14.png" />
+                    <h2>brown bread</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
+                        perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
+                        veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
+                    <span>19.55</span>
+                    <button>Buy now</button>
+                </div>
+                <div class="product">
+                    <img src="images/image 14.png" />
+                    <h2>brown bread</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae
+                        perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores
+                        veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
+                    <span>19.55</span>
+                    <button>Buy now</button>
+                </div>
+            </div>
         </div>
         </div>
         <div class="app-section">
-            <h2>Simple way to order your food</h2>
-            <p>
-                Some food has looked so awful that it's looked like something that the dog's brought home, yet after one
-                mouthful I've been left eating my thoughts, my words.
-            </p>
-            <ul>
-                <li>Select Your Food</li>
-                <li>Add To Cart</li>
-                <li>Order Your Food</li>
-            </ul>
-            <a href="https://apps.apple.com/ua/iphone/apps">
-                <img src="./images/app store.png" />
-            </a>
-            <a href="https://play.google.com/store/games?hl=ru">
-                <img src="./images/play store.png" />
-            </a>
-            <img src="./images/sushi-play.png" />
+            <div class="app-text">
+                <div class="app-text-up">
+                <h2>Simple way to order your food</h2>
+                <p>
+                    Some food has looked so awful that it's looked like something that the dog's brought home, yet after
+                    one
+                    mouthful I've been left eating my thoughts, my words.
+                </p>
+</div><div>
+                <ol>
+                    <li>Select Your Food</li>
+                    <li>Add To Cart</li>
+                    <li>Order Your Food</li>
+                </ol>
+                <a href="https://apps.apple.com/ua/iphone/apps">
+                    <img src="./images/app store.png" />
+                </a>
+                <a href="https://play.google.com/store/games?hl=ru">
+                    <img src="./images/play store.png" />
+                </a>
+            </div>
+            <div class="sushi-play">
+            <img src="./images/sushi-play.png" class="sushi-shop" /></div>
+        </div>
         </div>
 
-       <section id="contact" class="contact">
+        <section id="contact" class="contact">
             <h2>Зв'яжіться з нами</h2>
             <form action="#">
                 <label> Ваше ім'я
-                    <input type="text" name="name" placeholder="Інна Шевченко" required/>
+                    <input type="text" name="name" placeholder="Інна Шевченко" required />
                 </label>
                 <label> Ваш Email
-                    <input type="email" name="email" placeholder="gmail@gmail.com" required/>
+                    <input type="email" name="email" placeholder="gmail@gmail.com" required />
                 </label>
                 <label> Ваше повідомлення
-                    <input type="text" name="message" placeholder="Повідомлення йде тут..." required/>
+                    <input type="text" name="message" placeholder="Повідомлення йде тут..." required />
                 </label>
                 <button type="submit">Відправити</button>
             </form>
         </section>
 
-            </form>
+        </form>
         </div>
-     <footer>
-        <div class="footer-column">
-            <img src="./images/Круглий логотип суші з паличками.png" alt="іконка" width="60px" height="60px"/>
-            <p>Солоне задоволення, сповнене копченого м'яса.</p>
-            <div class="icons">
-                <a href="https://instagram.com">
-                    <img src="./images/Inst.png">
-                </a>
-                <a href="https://facebook.com">
-                    <img src="./images/Facebook.png">
-                </a>
-                <a href="https://tiktok.com">
-                    <img src="./images/TikTok.png">
-                </a>
-                <a href="https://youtube.com">
-                    <img src="./images/YouTube.png">
-                </a>
+        <footer>
+            <div class="footer-column">
+                <img src="./images/Круглий логотип суші з паличками.png" alt="іконка" width="60px" height="60px" />
+                <p>смакота з соєвим совсом </p>
+                <div class="icons">
+                    <a href="https://instagram.com">
+                        <img src="./images/Inst.png">
+                    </a>
+                    <a href="https://facebook.com">
+                        <img src="./images/Facebook.png">
+                    </a>
+                    <a href="https://tiktok.com">
+                        <img src="./images/TikTok.png">
+                    </a>
+                    <a href="https://youtube.com">
+                        <img src="./images/YouTube.png">
+                    </a>
+                </div>
             </div>
-        </div>
-        <div class="footer-column">
-            <nav>
-                <a href="#hero">Main</a>
-                <a href="#about">About Us</a>
-                <a href="#products">Products</a>
-                <a href="#app">App</a>
-                <a href="#contact">Contact form</a>
-            </nav>
-        </div>
-        <div class="footer-column">
-            <h3>Contacts</h3>
-            <a href="tel:+380631234567">+380631234567</a>
-            <a href="mail:info@kabanosy.com">info@kabanosy.com</a>
-        </div>
-        <div class="footer-column">
-            <h3>Location</h3>
-            <p>вул. Хрещатик 1, Київ, Україна</p>
-            <p>просп. Свободи 2, Львів, Україна</p>
-        </div>
-    </footer>
+            <div class="footer-column">
+                <nav>
+                    <a href="#hero">Main</a>
+                    <a href="#about">About Us</a>
+                    <a href="#products">Products</a>
+                    <a href="#app">App</a>
+                    <a href="#contact">Contact form</a>
+                </nav>
+            </div>
+            <div class="footer-column">
+                <h3>Contacts</h3>
+                <a href="tel:+380631234567">+380631234567</a>
+                <a href="mail:info@Sushi.com">info@Sushi.com</a>
+            </div>
+            <div class="footer-column">
+                <h3>Location</h3>
+                <p>вул. Хрещатик 1, Київ, Україна</p>
+                <p>просп. Свободи 2, Львів, Україна</p>
+            </div>
+        </footer>
     </main>
 </body>
 
 </html>
-<!-- <div class="product">
-    <img src="" />
-    <h2>brown bread</h2>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam et voluptatem repudiandae perspiciatis earum, quam excepturi repellat sapiente eius ad tenetur delectus dolores veritatis placeat aliquam sunt. Error, repellendus facilis?</p>
-    <span>19.55</span>
-    <button>Buy now</button>
-</div> -->
+
 </main>
 </body>
 
